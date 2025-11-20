@@ -4,11 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bc6be9c0-4150-4fa9-8f83-f9eae9184f00" name="更改" comment="" />
+    <list default="true" id="bc6be9c0-4150-4fa9-8f83-f9eae9184f00" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/testingTutorial/TestEqualsAndHashcode.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testingTutorial/TestEqualsAndHashcode.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/testingTutorial/TestMaps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testingTutorial/TestMaps.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/testingTutorial/TestUnmodfiableLists.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testingTutorial/TestUnmodfiableLists.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
@@ -20,9 +30,9 @@
       </MavenGeneralSettings>
     </option>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="35jeRYvp3F9cnU9OmDPomQnOdd9" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -30,9 +40,17 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JUnit.TestEqualsAndHashcode.executor": "Run",
+    "JUnit.TestMaps.executor": "Run",
+    "Maven.testingTutorial [clean].executor": "Run",
+    "Maven.testingTutorial [compile].executor": "Run",
+    "Maven.testingTutorial [install].executor": "Run",
+    "Maven.testingTutorial [test].executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/University--大学/Massey/2025秋季--大三上--软件工程设计与构建/week9/Tutorial8_Testing-main",
+    "last_opened_file_path": "D:/University--大学/Massey/2025秋季--大三上--软件工程设计与构建/week9/Tutorial8_Testing",
     "settings.editor.selected.configurable": "MavenSettings"
   }
 }]]></component>
